@@ -9,8 +9,10 @@ NRP   : 5025251070
 Kelas : Pemrograman Web A
 
 ### Deskripsi 
-
 Tugas 7, men-deploy web agar bisa diakses secara publik
+
+### Link
+https://triplesilver.alwaysdata.net/
 
 ### Hosting Type
 Alwaysdata (freeplan) - PHP & MySQL
