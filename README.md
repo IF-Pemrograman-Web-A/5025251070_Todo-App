@@ -24,3 +24,7 @@ Alwaysdata (freeplan) - PHP & MySQL
 4. Setup database dengan membuat database baru di Alwaysdata
 5. Import database lokal (data.sql) ke database yang baru dibuat melalui phpmyadmin
 6. Mengubah konfigurasi di file `.env` (DB_HOST, DB_USER, DB_PASS, DB_NAME) agar terhubung dengan database server Alwaysdata.
+
+### Preview 
+<img width="1920" height="1664" alt="Screenshot 2026-11-30 at 20-30-57 To Do List - Personal   Shared" src="https://github.com/user-attachments/assets/bf0c6c51-c62e-40ed-9319-db577da331cb" />
+
